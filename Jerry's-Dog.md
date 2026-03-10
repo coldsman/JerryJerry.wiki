@@ -1,0 +1,1 @@
+This is jerry's dog ![Toodles](Screenshot_10-3-2026_105142_www.shihtzurescue.org.jpeg)
